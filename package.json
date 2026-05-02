@@ -10,8 +10,10 @@
   },
   "dependencies": {
     "@tailwindcss/vite": "^4.2.4",
+    "axios": "^1.9.0",
     "tailwindcss": "^4.2.4",
-    "vue": "^3.4.37"
+    "vue": "^3.4.37",
+    "vue-router": "^4.5.1"
   },
   "devDependencies": {
     "@vitejs/plugin-vue": "^5.1.2",
